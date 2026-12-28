@@ -1,0 +1,73 @@
+
+# GOOGLE CLOUD AI HACKATHON - WEEK 1
+# Python Basics, Conditions and Loops
+
+print("WEEK 1 PYTHON PRACTICE")
+
+# 1. Variables and Data Types
+name = "Student"
+age = 20
+marks = 85.5
+passed = True
+
+print("\n1. DATA TYPES")
+print(name, type(name))
+print(age, type(age))
+print(marks, type(marks))
+print(passed, type(passed))
+
+# 2. Input and Output
+print("\n2. INPUT AND OUTPUT")
+a = 10
+b = 20
+print("Sum:", a + b)
+
+# 3. Positive, Negative or Zero
+print("\n3. NUMBER CHECK")
+num = 15
+
+if num > 0:
+    print("Positive")
+elif num < 0:
+    print("Negative")
+else:
+    print("Zero")
+
+# 4. Largest of Three Numbers
+print("\n4. LARGEST NUMBER")
+x, y, z = 10, 25, 15
+print("Largest:", max(x, y, z))
+
+# 5. For Loop
+print("\n5. FOR LOOP")
+for i in range(1, 11):
+    print(i, end=" ")
+
+# 6. While Loop - Sum of N Numbers
+print("\n\n6. WHILE LOOP")
+n = 5
+total = 0
+i = 1
+
+while i <= n:
+    total += i
+    i += 1
+
+print("Sum:", total)
+
+# 7. Prime Number
+print("\n7. PRIME NUMBER")
+number = 7
+is_prime = True
+
+for i in range(2, number):
+    if number % i == 0:
+        is_prime = False
+        break
+
+if is_prime and number > 1:
+    print("Prime")
+else:
+    print("Not Prime")
+
+print("\nWeek 1 practice completed.")
